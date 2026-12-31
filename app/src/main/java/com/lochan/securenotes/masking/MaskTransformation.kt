@@ -16,5 +16,4 @@ class MaskTransformation : VisualTransformation {
         }
         return TransformedText(AnnotatedString(String(chars)), OffsetMapping.Identity)
     }
-
 }
