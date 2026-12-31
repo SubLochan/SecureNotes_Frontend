@@ -17,4 +17,4 @@ fun parse(text: String): List<Annotation> {
 
         }
         .toList()
-}
+    }
